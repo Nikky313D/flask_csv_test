@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 HTML = '''
 <!doctype html>
-<title>Prueba carga CSV</title>
+<title>Prueba carga CSV Version2</title>
 <h1>Sube tu archivo CSV</h1>
 <form method=post enctype=multipart/form-data>
   <input type=file name=file>
